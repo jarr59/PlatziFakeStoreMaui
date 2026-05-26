@@ -1,0 +1,5 @@
+<Solution>
+  <Project Path="src/PlatziFakeStoreMaui.App/PlatziFakeStoreMaui.App.csproj">
+    <Deploy Solution="Debug|*" />
+  </Project>
+</Solution>
